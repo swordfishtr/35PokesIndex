@@ -1,11 +1,11 @@
 Winter 2027
-code: /challenge gen9nationaldex35pokes @@@ -All Pokemon, +Unobtainable, +Past, Max Level = 5, -ND Uber, -ND AG, -ND OU, -ND UUBL, -ND UU, -ND RUBL, -ND RU, -ND NFE, -ND LC, +Scraggy, +Polchageist, +Cleffa, +Happiny, +Lickitung, +Grimmer-Alola, +Farfetch'd-Galar, +Nymble, +Shellder, +Porygon, +Smoochum, +Nacli, +Deerling, +Blitzle, +Axew, +Hatenna, +Machop, +Trapinch, +Lilipup, +Lileep, +Timburr, +Larvesta, +Horsea, +Rellor, +Pikipek, +Slugma, +Chikorita, +Stunky, +Bergmite, +Drillbur, +Gossifleur, +Pineco, +Silicobra, +Solosis, +Cottonee
+code: /challenge gen9nationaldex35pokes @@@ -All Pokemon, +Unobtainable, +Past, Max Level = 5, -ND Uber, -ND AG, -ND OU, -ND UUBL, -ND UU, -ND RUBL, -ND RU, -ND NFE, -ND LC, +Scraggy, +Poltchageist, +Cleffa, +Happiny, +Lickitung, +Grimer-Alola, +Farfetch'd-Galar, +Nymble, +Shellder, +Porygon, +Smoochum, +Nacli, +Deerling, +Blitzle, +Axew, +Hatenna, +Machop, +Trapinch, +Lillipup, +Lileep, +Timburr, +Larvesta, +Horsea, +Rellor, +Pikipek, +Slugma, +Chikorita, +Stunky, +Bergmite, +Drilbur, +Gossifleur, +Pineco, +Silicobra, +Solosis, +Cottonee
 Scraggy
-Polchageist
+Poltchageist
 Cleffa
 Happiny
 Lickitung
-Grimmer-Alola
+Grimer-Alola
 Farfetch'd-Galar
 Nymble
 Shellder
@@ -18,7 +18,7 @@ Axew
 Hatenna
 Machop
 Trapinch
-Lilipup
+Lillipup
 Lileep
 Timburr
 Larvesta
@@ -29,7 +29,7 @@ Slugma
 Chikorita
 Stunky
 Bergmite
-Drillbur
+Drilbur
 Gossifleur
 Pineco
 Silicobra
