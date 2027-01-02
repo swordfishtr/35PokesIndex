@@ -1,0 +1,37 @@
+Dec 2026
+code: /challenge gen9nationaldex35pokes @@@ -All Pokemon, +Unobtainable, +Past, -ND Uber, -ND AG, -ND OU, -ND UUBL, -ND UU, -ND RUBL, -ND RU, -ND NFE, -ND LC, +Grafaiai, +Galvantula, +Meganium, +Parasect, +Beartic, +Chatot, +Musharna, +Mudsdale, +Roserade, +Quagsire, +Plusle, +Copperajah, +Sawsbuck, +Grapploct, +Weezing-Base, +Seviper, +Greedent, +Vileplume, +Crustle, +Ambipom, +Tsareena, +Regice, +Dudunsparce, +Braviary, +Accelgor, +Lilligant-Base, +Froslass, +Victreebel, +Politoed, +Throh, +Chimecho, +Perrserker, +Mothim, +Jellicent, +Jumpluff
+Grafaiai
+Galvantula
+Meganium
+Parasect
+Beartic
+Chatot
+Musharna
+Mudsdale
+Roserade
+Quagsire
+Plusle
+Copperajah
+Sawsbuck
+Grapploct
+Weezing
+Seviper
+Greedent
+Vileplume
+Crustle
+Ambipom
+Tsareena
+Regice
+Dudunsparce
+Braviary
+Accelgor
+Lilligant
+Froslass
+Victreebel
+Politoed
+Throh
+Chimecho
+Perrserker
+Mothim
+Jellicent
+Jumpluff
